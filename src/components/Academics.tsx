@@ -41,10 +41,10 @@ export default function Academics({ config, onNavigate }: AcademicsProps) {
                 <span>REB & NESA National Secondary Standards</span>
               </div>
               <h3 className="font-sans font-extrabold text-2xl sm:text-3xl text-white tracking-tight leading-snug">
-                G.S Gacuba II A Secondary Learning Streams
+                Graben Highlight Academy Learning Streams
               </h3>
               <p className="text-amber-100 text-xs sm:text-sm leading-relaxed font-light">
-                G.S Gacuba II A provides authorized lower secondary (O'Level S1-S3) and upper secondary (A'Level) programs under the Rwanda Basic Education Board (REB) and National Examination and School Inspection Authority (NESA). Our flagship combinations include <strong>Mathematics, Physics, Computer Science (MPC)</strong> and <strong>History, Geography, Language (HGL)</strong>.
+                Graben Highlight Academy provides lower secondary (O'Level S1-S3) and upper secondary (A'Level) programs under the Rwanda Basic Education Board (REB) and National Examination and School Inspection Authority (NESA). Our flagship combinations include <strong>Mathematics, Physics, Computer Science (MPC)</strong> and <strong>History, Geography, Language (HGL)</strong>.
               </p>
               <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10">
@@ -56,7 +56,7 @@ export default function Academics({ config, onNavigate }: AcademicsProps) {
                   <span className="text-amber-100 text-[11px]">History, Geography & Language Stream</span>
                 </div>
                 <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10">
-                  <span className="text-[#ea580c] font-bold block mb-0.5">TTC Gacuba II Partner</span>
+                  <span className="text-[#ea580c] font-bold block mb-0.5">Education Partners</span>
                   <span className="text-amber-100 text-[11px]">Teacher training & ECD synergy</span>
                 </div>
               </div>
@@ -68,7 +68,7 @@ export default function Academics({ config, onNavigate }: AcademicsProps) {
                 <span>NESA Accreditation Status</span>
               </div>
               <p className="text-xs text-amber-100 leading-relaxed font-light">
-                All candidates at G.S Gacuba II A are registered directly with NESA for national examinations at Senior 3 (O'Level) and Senior 6 (A'Level).
+                Candidates are registered with NESA for national examinations at Senior 3 (O'Level) and Senior 6 (A'Level).
               </p>
               <button
                 onClick={() => onNavigate && onNavigate("contact")}

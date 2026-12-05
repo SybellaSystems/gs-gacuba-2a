@@ -16,21 +16,21 @@ export default function CampusExperience({ config, onNavigate }: CampusExperienc
       title: "Day Scholar Campus & Study Courtyard",
       icon: "Home",
       tagline: "Vibrant Day School Environment in Gisenyi Sector",
-      content: "Located in the heart of Gisenyi sector near TTC Gacuba II, G.S Gacuba II A provides a secure, well-structured day school environment. Day scholars benefit from spacious study courtyards, peer discussion zones, clean sanitation facilities, and disciplined daily routines under REB standards.",
+      content: "Located in the heart of Gisenyi sector, Graben Highlight Academy provides a secure, well-structured day school environment. Day scholars benefit from spacious study courtyards, peer discussion zones, clean sanitation facilities, and disciplined daily routines under REB standards.",
       highlights: [
         "Spacious outdoor study courtyards and discussion benches",
         "Secure campus perimeter and active student safety protocols",
-        "Proximity to TTC Gacuba II campus and educational hubs",
+        "Connections to local educational partners",
         "Clean drinking water stations and sanitary facilities"
       ],
-      image: "/assets/gacuba_campus.jpg"
+      image: "/assets/academy_campus.jpg"
     },
     {
       id: "sports-facilities",
       title: "Basketball Courts & Sports Grounds",
       icon: "Trophy",
       tagline: "Home of District Basketball Champions & Athletics",
-      content: "Physical fitness is central to our school identity. G.S Gacuba II A features dedicated outdoor basketball courts, a football field, volleyball courts, and track facilities where student athletes train daily for Rubavu District and national FEASSSA tournaments.",
+      content: "Physical fitness is central to our school identity. Graben Highlight Academy features dedicated outdoor basketball courts, a football field, volleyball courts, and track facilities where student athletes train daily for district and national tournaments.",
       highlights: [
         "Standard outdoor basketball court with night lighting options",
         "Multi-sport grounds for football, volleyball, and athletics",
@@ -51,7 +51,7 @@ export default function CampusExperience({ config, onNavigate }: CampusExperienc
         "Spacious, well-lit classrooms designed for interactive teaching",
         "Reference library stocked with REB and NESA curriculum guides"
       ],
-      image: "/assets/gacuba_mpc.jpg"
+      image: "/assets/academy_mpc.jpg"
     },
     {
       id: "wellness-health",
@@ -65,7 +65,7 @@ export default function CampusExperience({ config, onNavigate }: CampusExperienc
         "Routine health and hygiene educational workshops",
         "Direct emergency care linkage with Rubavu District Hospital"
       ],
-      image: "/assets/gacuba_basketball.jpg"
+      image: "/assets/academy_basketball.jpg"
     }
   ];
 
@@ -96,7 +96,7 @@ export default function CampusExperience({ config, onNavigate }: CampusExperienc
             GISENYI SECTOR DAY SCHOOL CAMPUS
           </span>
           <h2 className="font-sans font-extrabold text-3xl sm:text-4xl text-gray-900 tracking-tight">
-            G.S Gacuba II A Campus & Athletics Facilities
+            Graben Highlight Academy Campus & Athletics Facilities
           </h2>
           <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">
             Discover our day school facilities in Rubavu District, from our championship basketball court to our MPC computer science lab.
@@ -180,10 +180,10 @@ export default function CampusExperience({ config, onNavigate }: CampusExperienc
         <div className="bg-gradient-to-br from-[#2c1308] via-[#5c2a18] to-[#1e0a04] border border-[#ea580c]/30 rounded-3xl p-6 sm:p-10 text-white shadow-xl space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-amber-400 font-extrabold text-xs uppercase tracking-widest">
-              G.S GACUBA II A DAY SCHOLAR ROUTINE
+              GRABEN HIGHLIGHT ACADEMY DAY SCHOLAR ROUTINE
             </span>
             <h3 className="font-sans font-extrabold text-2xl sm:text-3xl tracking-tight">
-              A Day in the Life of a G.S Gacuba II A Scholar
+              A Day in the Life of a Graben Highlight Academy Scholar
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm font-light">
               Balancing morning devotions, intensive academic lessons, lab practicals, and afternoon athletic training.

@@ -2,27 +2,27 @@ import { SchoolConfig } from "../types";
 
 export const SCHOOLS_DATA: SchoolConfig[] = [
   {
-    id: "gs-gacuba-2a",
-    name: "G.S Gacuba 2 A",
-    frenchName: "G.S Gacuba 2 A",
+    id: "graben-highlight-academy",
+    name: "Graben Highlight Academy",
+    frenchName: "Graben Highlight Academy",
     slogan: "Academic Excellence, Civic Discipline & Athletic Leadership",
     established: "1982",
-    location: "Gisenyi Sector, near TTC Gacuba II Campus, Rubavu District",
+    location: "Gisenyi Sector, Rubavu District",
     district: "Rubavu",
     type: "Government-Aided Day Secondary School",
     gender: "Co-educational (Boys & Girls)",
-    logoUrl: "/assets/gacuba_logo.svg",
+    logoUrl: "/assets/graben-highlight-academy-logo.svg",
     primaryColor: "#5c2a18", // Deep Rich Warm Brown
     secondaryColor: "#ea580c", // Vibrant Athletic Orange
     accentColor: "#9a3412", // Burnt Terracotta Orange
     contact: {
-      email: "info@gsgacuba2a.edu.rw",
+      email: "info@grabenhighlightacademy.edu.rw",
       phone: "+250 788 567 890",
-      address: "Gisenyi Sector, near TTC Gacuba II Campus, Rubavu District, Western Province, Rwanda",
-      facebook: "https://facebook.com/gsgacuba2a",
-      twitter: "https://twitter.com/gsgacuba2a",
-      instagram: "https://instagram.com/gs_gacuba2a_official",
-      youtube: "https://youtube.com/@gsgacuba2a"
+      address: "Gisenyi Sector, Rubavu District, Western Province, Rwanda",
+      facebook: "https://facebook.com/grabenhighlightacademy",
+      twitter: "https://twitter.com/grabenhighlightacademy",
+      instagram: "https://instagram.com/grabenhighlightacademy",
+      youtube: "https://youtube.com/@grabenhighlightacademy"
     },
     heroSlides: [
       {
@@ -32,21 +32,21 @@ export const SCHOOLS_DATA: SchoolConfig[] = [
         tag: "Active Sports & Athletics Program"
       },
       {
-        image: "/assets/gacuba_mpc.jpg",
+        image: "/assets/academy_mpc.jpg",
         title: "A'Level Science & Computing (MPC Combination)",
         description: "Preparing future innovators with intensive training in Advanced Mathematics, Physics, and Computer Science under the NESA national curriculum.",
         tag: "MPC Science Combination"
       },
       {
-        image: "/assets/gacuba_campus.jpg",
+        image: "/assets/academy_campus.jpg",
         title: "A'Level Humanities & Languages (HGL Combination)",
         description: "Cultivating critical thinkers and civic leaders through History, Geography, and Language studies in the heart of Gisenyi sector.",
         tag: "HGL Humanities Track"
       }
     ],
     welcome: {
-      title: "Welcome to Groupe Scolaire Gacuba II A",
-      message: "Groupe Scolaire Gacuba II A (G.S Gacuba II A) is a premier government-aided day school located in the vibrant Gisenyi sector of Rubavu District, Western Province. Serving both Ordinary Level (O'Level S1–S3) and Advanced Level (A'Level) secondary students, our institution delivers a well-rounded education under the guidelines of the Rwanda Education Board (REB) and the National Examination and School Inspection Authority (NESA). Our A'Level academic streams offer prestigious combinations in Mathematics, Physics, Computer Science (MPC) as well as History, Geography, and Language (HGL). Situated adjacent to the TTC Gacuba II campus—renowned for teacher education and Early Childhood Development (ECD)—G.S Gacuba II A is equally celebrated for its competitive sports academy, fostering disciplined student athletes in basketball, football, volleyball, and track athletics.",
+      title: "Welcome to Graben Highlight Academy",
+      message: "Graben Highlight Academy is a government-aided day school located in the vibrant Gisenyi sector of Rubavu District, Western Province. Serving both Ordinary Level (O'Level S1–S3) and Advanced Level (A'Level) secondary students, our institution delivers a well-rounded education under the guidelines of the Rwanda Education Board (REB) and the National Examination and School Inspection Authority (NESA). Our A'Level academic streams offer prestigious combinations in Mathematics, Physics, Computer Science (MPC) as well as History, Geography, and Language (HGL). Working with local education partners, Graben Highlight Academy is equally committed to its competitive sports academy, fostering disciplined student athletes in basketball, football, volleyball, and track athletics.",
       authorName: "SEBUHORO Ernest",
       authorRole: "Headmaster",
       authorImage: "/assets/principal_portrait.jpg"
@@ -77,15 +77,15 @@ export const SCHOOLS_DATA: SchoolConfig[] = [
         icon: "GraduationCap"
       },
       {
-        title: "ECD & Teacher Training Partnership (TTC Gacuba II)",
+        title: "ECD & Teacher Training Partnership",
         code: "TTC / ECD",
-        description: "Direct collaboration with neighboring TTC Gacuba II for Early Childhood Development mentorship, practical teaching orientation, and community outreach.",
+        description: "Partnerships supporting Early Childhood Development mentorship, practical teaching orientation, and community outreach.",
         icon: "HeartHandshake"
       }
     ],
     sportsAcademy: {
-      title: "G.S Gacuba II A Athletic & Sports Academy",
-      description: "At G.S Gacuba II A, athletics and academic rigor go hand-in-hand. Our school sports academy provides elite coaching in basketball, football, volleyball, and track athletics. Participating in Rubavu District and national FEASSSA school competitions, our student athletes build endurance, leadership, sportsmanship, and academic resilience.",
+      title: "Graben Highlight Academy Athletic & Sports Academy",
+      description: "At Graben Highlight Academy, athletics and academic rigor go hand-in-hand. Our school sports academy provides coaching in basketball, football, volleyball, and track athletics. Participating in district and national school competitions, our student athletes build endurance, leadership, sportsmanship, and academic resilience.",
       image: "/assets/hero_athlete.jpg",
       features: [
         "Competitive Basketball program with active student league tournaments",

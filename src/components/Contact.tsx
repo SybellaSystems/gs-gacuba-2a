@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { SchoolConfig } from "../types";
-import { submitInquiry } from "../lib/supabase";
 import LucideIcon from "./LucideIcon";
 
 interface ContactProps {
@@ -15,32 +14,12 @@ export default function Contact({ config }: ContactProps) {
     academicStream: "",
     message: ""
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
-  const [submittedSnapshot, setSubmittedSnapshot] = useState<any>(null);
-  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [submittedSnapshot, setSubmittedSnapshot] = useState<typeof formData | null>(null);
   const [copied, setCopied] = useState(false);
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    setSubmitError(null);
-
-    const result = await submitInquiry({
-      name: formData.name,
-      email: formData.email,
-      phone: formData.phone,
-      academicStream: formData.academicStream,
-      message: formData.message,
-    });
-
-    setIsSubmitting(false);
-
-    if (!result.success) {
-      setSubmitError(result.error || "Unable to submit inquiry at this time.");
-      return;
-    }
-
     setSubmittedSnapshot({ ...formData });
     setSubmitSuccess(true);
     setFormData({
@@ -115,7 +94,7 @@ Sent via Online Admissions Portal.`;
           </h2>
           <div className="h-1 w-16 bg-gray-200 mx-auto rounded-full" />
           <p className="text-gray-500 text-sm sm:text-base">
-            Enroll today for the academic year. Complete the official form below to send your application package directly to our admissions registrar email.
+            Prepare an enrollment inquiry on this device, then open your email app to send it to the school. Nothing is stored or sent by this website.
           </p>
         </div>
 
@@ -133,9 +112,9 @@ Sent via Online Admissions Portal.`;
                     <LucideIcon name="Check" size={18} className="stroke-[3]" />
                   </div>
                   <div>
-                    <h4 className="font-sans font-extrabold text-sm sm:text-base text-emerald-900">Inquiry Submitted Successfully!</h4>
+                    <h4 className="font-sans font-extrabold text-sm sm:text-base text-emerald-900">Your inquiry is ready to send</h4>
                     <p className="text-xs text-emerald-800/80 leading-relaxed font-light mt-1">
-                      Your submission has been saved to the school inquiry database. A registrar will follow up with you using <strong>{submittedSnapshot.email}</strong> or <strong>{submittedSnapshot.phone}</strong>.
+                      This website has not sent or saved your information. Choose “Open Email App” to send it to the school, or copy the details and contact the school another way.
                     </p>
                   </div>
                 </div>
@@ -176,7 +155,7 @@ Sent via Online Admissions Portal.`;
                   </div>
                 </div>
 
-                {/* Submitting CTAs */}
+                {/* Local-only follow-up actions */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <a
                     href={getMailtoUrl()}
@@ -184,7 +163,7 @@ Sent via Online Admissions Portal.`;
                     style={{ backgroundColor: config.primaryColor }}
                   >
                     <LucideIcon name="Send" size={13} />
-                    <span>Send via Mail Client</span>
+                    <span>Open Email App</span>
                   </a>
 
                   <button
@@ -213,17 +192,12 @@ Sent via Online Admissions Portal.`;
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
-                {submitError && (
-                  <div className="rounded-2xl border border-red-100 bg-red-50 p-4 text-sm text-red-700">
-                    {submitError}
-                  </div>
-                )}
                 <div className="border-b border-gray-200/50 pb-4 mb-2">
                   <h3 className="font-extrabold text-gray-950 text-base sm:text-lg tracking-tight">
-                    Submit Online Enrollment Form
+                    Prepare Enrollment Inquiry
                   </h3>
                   <p className="text-gray-400 text-[11px] font-light mt-1">
-                    Fill in your details below to submit your inquiry and enroll through the school's official admissions workflow.
+                    Your details stay in this page until you leave. After preparing the message, choose whether to send it using your email app.
                   </p>
                 </div>
 
@@ -305,21 +279,11 @@ Sent via Online Admissions Portal.`;
 
                 <button
                   type="submit"
-                  disabled={isSubmitting}
-                  className="w-full text-center py-3.5 rounded-xl text-xs font-bold text-white shadow-sm hover:shadow-md transition-all active:scale-[0.99] disabled:opacity-75 flex items-center justify-center space-x-2 cursor-pointer"
+                  className="w-full text-center py-3.5 rounded-xl text-xs font-bold text-white shadow-sm hover:shadow-md transition-all active:scale-[0.99] flex items-center justify-center space-x-2 cursor-pointer"
                   style={{ backgroundColor: config.primaryColor }}
                 >
-                  {isSubmitting ? (
-                    <>
-                      <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
-                      <span>Preparing application...</span>
-                    </>
-                  ) : (
-                    <>
-                      <span>Submit Application Form</span>
-                      <LucideIcon name="ArrowRight" size={13} />
-                    </>
-                  )}
+                  <span>Prepare Inquiry</span>
+                  <LucideIcon name="ArrowRight" size={13} />
                 </button>
               </form>
             )}
@@ -335,10 +299,10 @@ Sent via Online Admissions Portal.`;
                 <span>Official Fees Structure & Billing Notice</span>
               </div>
               <h4 className="font-bold text-sm sm:text-base text-white tracking-tight">
-                G.S Gacuba II A Fees & Admission Guidance
+                Graben Highlight Academy Fees & Admission Guidance
               </h4>
               <p className="text-blue-100 text-xs leading-relaxed font-light">
-                For up-to-date fees, boarding details, and admission requirements at G.S Gacuba II A, please contact school administration directly. Our team can provide the latest term rates, application steps, and guidance for day scholars and boarding candidates under Rwanda Education Board (REB) policy.
+                For up-to-date fees, boarding details, and admission requirements at Graben Highlight Academy, please contact school administration directly. Our team can provide the latest term rates, application steps, and guidance for day scholars and boarding candidates under Rwanda Education Board (REB) policy.
               </p>
               <div className="pt-2 flex items-center space-x-2 text-[11px] text-emerald-300 font-semibold border-t border-white/10">
                 <LucideIcon name="ShieldCheck" size={14} />
@@ -394,7 +358,7 @@ Sent via Online Admissions Portal.`;
                     <LucideIcon name="MapPin" size={14} />
                   </div>
                   <h4 className="font-bold text-slate-900 text-xs sm:text-sm uppercase tracking-wider">
-                    G.S Gacuba II A Campus Location
+                    Graben Highlight Academy Campus Location
                   </h4>
                 </div>
                 <span className="text-[10px] font-bold text-slate-400 bg-white px-2.5 py-1 rounded-full border border-gray-100">
@@ -405,7 +369,7 @@ Sent via Online Admissions Portal.`;
               <div className="mapouter relative w-full h-[340px] rounded-xl overflow-hidden border border-gray-200 shadow-inner">
                 <div className="gmap_canvas w-full h-full overflow-hidden bg-none">
                   <iframe 
-                    title="G.S Gacuba II A Google Map"
+                    title="Graben Highlight Academy Google Map"
                     className="gmap_iframe w-full h-[340px] border-0" 
                     width="100%" 
                     height="340" 
@@ -413,7 +377,7 @@ Sent via Online Admissions Portal.`;
                     scrolling="no" 
                     marginHeight={0} 
                     marginWidth={0} 
-                    src="https://maps.google.com/maps?width=600&amp;height=400&amp;hl=en&amp;q=gacuba+ii+a+school+rubavu&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+                    src="https://maps.google.com/maps?width=600&amp;height=400&amp;hl=en&amp;q=Graben+Highlight+Academy+Rubavu&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
                   />
                 </div>
               </div>
@@ -421,10 +385,10 @@ Sent via Online Admissions Portal.`;
               <div className="flex items-center justify-between text-[11px] text-gray-500 font-light pt-1">
                 <span className="flex items-center space-x-1">
                   <LucideIcon name="Navigation" size={12} className="text-gray-400" />
-                  <span>Gisenyi Sector, near TTC Gacuba II</span>
+                  <span>{config.location}</span>
                 </span>
                 <a 
-                  href="https://maps.google.com/?q=gacuba+ii+a+school+rubavu" 
+                  href="https://maps.google.com/?q=Graben+Highlight+Academy+Rubavu"
                   target="_blank" 
                   rel="noreferrer"
                   className="font-bold hover:underline flex items-center space-x-1"

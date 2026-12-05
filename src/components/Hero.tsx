@@ -47,7 +47,7 @@ export default function Hero({ config, onCtaClick }: HeroProps) {
       badge: "General Secondary"
     },
     sports: {
-      title: "G.S Gacuba II A Athletics",
+      title: "Graben Highlight Academy Athletics",
       subtitle: "Championship Basketball, Football & Athletics Academy",
       icon: "Trophy",
       badge: "Rubavu District Stars"
@@ -170,8 +170,8 @@ export default function Hero({ config, onCtaClick }: HeroProps) {
                 <div className="text-amber-100/70 text-[11px] font-light">REB & NESA Authorized</div>
               </div>
               <div className="border-l border-white/10 pl-4">
-                <div className="font-extrabold text-[#ea580c] text-base sm:text-lg">TTC Gacuba II</div>
-                <div className="text-amber-100/70 text-[11px] font-light">Campus Neighbor</div>
+                <div className="font-extrabold text-[#ea580c] text-base sm:text-lg">Graben Highlight</div>
+                <div className="text-amber-100/70 text-[11px] font-light">Academy Campus</div>
               </div>
             </div>
 
@@ -185,14 +185,14 @@ export default function Hero({ config, onCtaClick }: HeroProps) {
               <div className="relative rounded-2xl overflow-hidden bg-gradient-to-t from-slate-950 via-slate-900 to-emerald-950 border border-white/15 group">
                 <img 
                   src="/assets/hero_athlete.jpg" 
-                  alt="GS Gacuba II A Star Student Athlete" 
+                  alt="Graben Highlight Academy student athlete"
                   className="w-full h-56 sm:h-64 object-cover object-top filter brightness-105 contrast-105 group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
                 
                 <div className="absolute top-3 left-3 bg-amber-500 text-slate-950 text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded-full shadow-md flex items-center space-x-1">
                   <LucideIcon name="Trophy" size={12} />
-                  <span>GS Gacuba II A #24 Athlete</span>
+                  <span>Graben Highlight Academy Athlete</span>
                 </div>
 
                 <div className="absolute bottom-3 left-3 right-3 text-left space-y-0.5">
@@ -213,7 +213,7 @@ export default function Hero({ config, onCtaClick }: HeroProps) {
                     <LucideIcon name="GraduationCap" size={16} />
                   </div>
                   <div>
-                    <h3 className="font-extrabold text-xs sm:text-sm text-white tracking-tight">G.S Gacuba II A Streams</h3>
+                    <h3 className="font-extrabold text-xs sm:text-sm text-white tracking-tight">Academy Learning Streams</h3>
                     <p className="text-[10px] text-blue-200/70 font-light">Select pathway to inspect</p>
                   </div>
                 </div>

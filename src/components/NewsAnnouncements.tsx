@@ -203,7 +203,7 @@ export default function NewsAnnouncements({ config }: NewsAnnouncementsProps) {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                   <div className="absolute bottom-4 left-4 right-4 text-white text-xs font-medium">
-                    G.S Gacuba 2 A • Official Bulletin
+                    Graben Highlight Academy • Official Bulletin
                   </div>
                 </div>
               )}
@@ -224,7 +224,7 @@ export default function NewsAnnouncements({ config }: NewsAnnouncementsProps) {
                 ) : (
                   <>
                     <p>
-                      G.S Gacuba 2 A continues its commitment to academic distinction and holistic student development.
+                      Graben Highlight Academy continues its commitment to academic distinction and holistic student development.
                     </p>
                     <p>
                       As a learning institution dedicated to excellence, our faculty and administration remain committed to equipping scholars with strong academic foundations, leadership, and discipline.
@@ -237,7 +237,7 @@ export default function NewsAnnouncements({ config }: NewsAnnouncementsProps) {
               <div className="pt-8 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
                 <div className="flex items-center space-x-2">
                   <LucideIcon name="ShieldCheck" size={16} className="text-emerald-600" />
-                  <span className="font-semibold text-gray-700">Official Release from G.S Gacuba 2 A Registry</span>
+                  <span className="font-semibold text-gray-700">Official Release from Graben Highlight Academy</span>
                 </div>
 
                 <div className="flex items-center space-x-3">

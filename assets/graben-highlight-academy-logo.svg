@@ -3,7 +3,7 @@
   <circle cx="100" cy="100" r="78" fill="#ffffff" stroke="#5c2a18" stroke-width="2"/>
   <path id="textPathTop" d="M 22,100 A 78,78 0 1,1 178,100" fill="none"/>
   <text fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" letter-spacing="1.2">
-    <textPath href="#textPathTop" startOffset="50%" text-anchor="middle">GROUPE SCOLAIRE GACUBA II A</textPath>
+    <textPath href="#textPathTop" startOffset="50%" text-anchor="middle">GRABEN HIGHLIGHT ACADEMY</textPath>
   </text>
   <g transform="translate(100,105)">
     <!-- Open Book -->
@@ -14,6 +14,6 @@
     <path d="M-11,-29 C-2,-18 -2,-18 -11,-7 M11,-29 C2,-18 2,-18 11,-7" fill="none" stroke="#ffffff" stroke-width="2"/>
     <!-- GS Banner -->
     <rect x="-42" y="26" width="84" height="18" rx="9" fill="#5c2a18"/>
-    <text x="0" y="39" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="900" text-anchor="middle">GS GACUBA II A</text>
+    <text x="0" y="39" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="900" text-anchor="middle">GRABEN ACADEMY</text>
   </g>
 </svg>

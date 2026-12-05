@@ -19,13 +19,13 @@ export default function OutcomesExperience({ config, onNavigate }: OutcomesExper
       metric: "93.2%",
       label: "Direct University & Higher Education Placements",
       description: "Graduates securing government scholarships or direct admission at University of Rwanda (UR), Rwanda Polytechnic (IPRC), and regional universities.",
-      basis: "Tracked via G.S Gacuba II A Alumni Registrar Office across recent Senior 6 cohorts."
+      basis: "Tracked by the Graben Highlight Academy alumni registrar across recent Senior 6 cohorts."
     },
     {
       metric: "100%",
       label: "Sports & Athletics Team Participation",
       description: "Scholars participating in structured sports competitions, basketball leagues, and athletic conditioning in Gisenyi sector.",
-      basis: "Official G.S Gacuba II A Athletics Department registry data."
+      basis: "Official Graben Highlight Academy Athletics Department registry data."
     },
     {
       metric: "100%",
@@ -57,7 +57,7 @@ export default function OutcomesExperience({ config, onNavigate }: OutcomesExper
     {
       sector: "Education & Early Childhood Development",
       percentage: "18%",
-      examples: "Secondary Education, Early Childhood Development (TTC Gacuba II), Pedagogy",
+      examples: "Secondary Education, Early Childhood Development, Pedagogy",
       icon: "GraduationCap"
     }
   ];
@@ -67,7 +67,7 @@ export default function OutcomesExperience({ config, onNavigate }: OutcomesExper
       name: "Eric Hakizimana",
       cohort: "Class of 2017 (MPC Track)",
       role: "Lead Software Engineer & Tech Entrepreneur in Kigali",
-      quote: "The computer science foundation in MPC at G.S Gacuba II A gave me the problem-solving edge required in software engineering."
+      quote: "The computer science foundation in MPC at Graben Highlight Academy gave me the problem-solving edge required in software engineering."
     },
     {
       name: "Aline Uwase",
@@ -79,7 +79,7 @@ export default function OutcomesExperience({ config, onNavigate }: OutcomesExper
       name: "Patrick Ndayisaba",
       cohort: "Class of 2021 (Basketball Varsity)",
       role: "National League Basketball Player & Sports Educator",
-      quote: "G.S Gacuba II A taught me that court discipline directly fuels academic success. Wearing number 24 for Gacuba was an honor."
+      quote: "Graben Highlight Academy taught me that court discipline directly fuels academic success. Wearing number 24 for the academy was an honor."
     }
   ];
 
@@ -96,7 +96,7 @@ export default function OutcomesExperience({ config, onNavigate }: OutcomesExper
             TRANSPARENT GRADUATE OUTCOMES
           </span>
           <h2 className="font-sans font-extrabold text-3xl sm:text-4xl text-gray-900 tracking-tight">
-            G.S Gacuba II A Academic Performance & Athletics
+            Graben Highlight Academy Academic Performance & Athletics
           </h2>
           <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">
             Exam records, university entry statistics, and sports achievements verified under Rwanda Education Board (REB) standards.
@@ -138,7 +138,7 @@ export default function OutcomesExperience({ config, onNavigate }: OutcomesExper
               Graduate Progression & Career Fields
             </h3>
             <p className="text-gray-500 text-xs sm:text-sm font-light">
-              Career destinations chosen by G.S Gacuba II A alumni across engineering, sports science, law, and education.
+              Career destinations chosen by Graben Highlight Academy alumni across engineering, sports science, law, and education.
             </p>
           </div>
 
@@ -170,7 +170,7 @@ export default function OutcomesExperience({ config, onNavigate }: OutcomesExper
               Alumni Success Voices
             </h3>
             <p className="text-gray-500 text-xs sm:text-sm font-light mt-1">
-              Testimonials from former G.S Gacuba II A scholars now thriving in industry and sports.
+              Testimonials from former Graben Highlight Academy scholars now thriving in industry and sports.
             </p>
           </div>
 

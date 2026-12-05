@@ -1,7 +1,6 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { SCHOOLS_DATA } from "./data/schools";
-import { fetchSchoolConfig } from "./lib/supabase";
 import Topbar from "./components/Topbar";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
@@ -47,37 +46,8 @@ function SubpageHeader({ title, subtitle, config }: { title: string; subtitle: s
 }
 
 export default function App() {
-  // Config for the school; fall back to bundled data if live DB config does not exist.
-  const [activeConfig, setActiveConfig] = useState(SCHOOLS_DATA[0]);
+  const activeConfig = SCHOOLS_DATA[0];
   const [activeSection, setActiveSection] = useState<string>("home");
-  const [isLoadingConfig, setIsLoadingConfig] = useState(true);
-  const [fetchError, setFetchError] = useState<string | null>(null);
-
-  useEffect(() => {
-    let isMounted = true;
-
-    async function loadConfig() {
-      try {
-        const config = await fetchSchoolConfig(SCHOOLS_DATA[0]);
-        if (!isMounted) return;
-        setActiveConfig(config);
-        if (config === SCHOOLS_DATA[0]) {
-          console.info("App: using fallback hardcoded config (no DB data returned)");
-        } else {
-          console.info("App: loaded config from Supabase DB");
-        }
-      } catch (error) {
-        setFetchError("Unable to load school content from Supabase.");
-      } finally {
-        if (isMounted) setIsLoadingConfig(false);
-      }
-    }
-
-    loadConfig();
-    return () => {
-      isMounted = false;
-    };
-  }, []);
 
   // Sync activeSection with browser pathname using react-router
   const location = useLocation();
@@ -143,7 +113,7 @@ export default function App() {
                   Welcome to our Campus Portal
                 </h2>
                 <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">
-                  Click on any of our dedicated website sections below to access full information about admissions, curriculum pathways, or civic leadership programs at G.S Gacuba 2 A.
+                  Click on any of our dedicated website sections below to access full information about admissions, curriculum pathways, or civic leadership programs at Graben Highlight Academy.
                 </p>
               </div>
 
@@ -283,7 +253,7 @@ export default function App() {
                     </div>
                     <h3 className="font-bold text-gray-900 text-base">Announcements & Bulletins</h3>
                     <p className="text-gray-500 text-xs font-light leading-relaxed">
-                      Read about Rubavu basketball finals, REB exam timetables, and academic announcements at G.S Gacuba II A.
+                      Read about basketball finals, exam timetables, and academic announcements at Graben Highlight Academy.
                     </p>
                   </div>
                   <button 
@@ -304,7 +274,7 @@ export default function App() {
                     </div>
                     <h3 className="font-bold text-gray-900 text-base">Online Enrollment Desk</h3>
                     <p className="text-gray-500 text-xs font-light leading-relaxed">
-                      Ready to apply? Complete our online form for O'Level, MPC, or HGL admission at G.S Gacuba II A.
+                      Ready to apply? Complete our online form for O'Level, MPC, or HGL admission at Graben Highlight Academy.
                     </p>
                   </div>
                   <button 
@@ -347,7 +317,7 @@ export default function App() {
           <div className="animate-fade-in">
             <SubpageHeader 
               title="About Our Institution" 
-              subtitle={`Founded in ${activeConfig.established}, Groupe Scolaire Gacuba II A (G.S Gacuba II A) is a government-aided day school in Gisenyi sector offering O'Level, MPC, and HGL streams.`}
+              subtitle={`Founded in ${activeConfig.established}, Graben Highlight Academy is a government-aided day school in Gisenyi sector offering O'Level, MPC, and HGL streams.`}
               config={activeConfig}
             />
             
@@ -357,17 +327,17 @@ export default function App() {
             {/* Principal Welcome Msg & History */}
             <Welcome config={activeConfig} />
 
-            {/* Deep History of Gacuba II Campus */}
+            {/* Academy history */}
             <section className="py-16 bg-white border-t border-gray-150">
               <div className="max-w-[1400px] mx-auto px-2 sm:px-4 lg:px-5">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                   <div className="lg:col-span-6 space-y-6">
                     <h3 className="font-sans font-extrabold text-2xl text-slate-900">Academic Vision & Civic Ethics</h3>
                     <p className="text-gray-600 text-xs sm:text-sm leading-relaxed font-light">
-                      At G.S Gacuba II A, our educational mission centers on academic rigor, technological competence, and athletic excellence. Under the Rwanda Basic Education Board (REB) national curriculum, we prepare young men and women to serve their community with honor and skill.
+                      At Graben Highlight Academy, our educational mission centers on academic rigor, technological competence, and athletic excellence. Under the Rwanda Basic Education Board (REB) national curriculum, we prepare young men and women to serve their community with honor and skill.
                     </p>
                     <p className="text-gray-600 text-xs sm:text-sm leading-relaxed font-light">
-                      Located near TTC Gacuba II in Rubavu District, our campus provides well-equipped computer science laboratories, science classrooms, and multi-sport grounds that nurture holistic development.
+                      Located in Rubavu District, our campus provides computer science laboratories, science classrooms, and multi-sport grounds that nurture holistic development.
                     </p>
                   </div>
                   <div className="lg:col-span-6 bg-slate-900/5 p-6 rounded-2xl border border-gray-100">
@@ -376,7 +346,7 @@ export default function App() {
                       {[
                         { title: "Academic Rigor", desc: "Top-tier REB and NESA national examination pass rates in MPC & HGL." },
                         { title: "Athletic Excellence", desc: "District-leading basketball team and varsity athletics." },
-                        { title: "Community Synergy", desc: "Strong synergy with TTC Gacuba II for educational development." }
+                        { title: "Community Synergy", desc: "Strong partnerships with local educators for community development." }
                       ].map((item, idx) => (
                         <div key={idx} className="flex space-x-3.5">
                           <div className="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center font-bold text-xs shrink-0">
@@ -411,7 +381,7 @@ export default function App() {
         {activeSection === "sports-academy" && (
           <div className="animate-fade-in">
             <SubpageHeader 
-              title="G.S Gacuba II A Sports & Athletics Academy" 
+              title="Graben Highlight Academy Sports & Athletics"
               subtitle="Combining rigorous academic studies with championship basketball, football varsity, volleyball, and track athletics in Rubavu District."
               config={activeConfig}
             />

@@ -58,7 +58,7 @@ export default function Gallery({ config }: GalleryProps) {
           </h2>
           <div className="h-1 w-16 bg-gray-200 mx-auto rounded-full" />
           <p className="text-gray-500 text-sm sm:text-base leading-relaxed font-light">
-            Explore authentic photographs of our facilities, assembly gatherings, football pitches, and daily student life at G.S Gacuba 2 A. Click any photo to open the lightbox gallery viewer.
+            Explore authentic photographs of our facilities, assembly gatherings, football pitches, and daily student life at Graben Highlight Academy. Click any photo to open the lightbox gallery viewer.
           </p>
         </div>
 

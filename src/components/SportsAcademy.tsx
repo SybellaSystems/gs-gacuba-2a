@@ -26,7 +26,7 @@ export default function SportsAcademy({ config, onNavigate }: SportsAcademyProps
               <div className="relative rounded-2xl overflow-hidden bg-gradient-to-t from-black via-transparent to-transparent p-1.5 border border-white/20 shadow-2xl group">
                 <img
                   src={config.sportsAcademy.image || "/assets/hero_athlete.jpg"}
-                  alt="G.S Gacuba II A Star Student Athlete #24"
+                  alt="Graben Highlight Academy student athlete"
                   referrerPolicy="no-referrer"
                   className="w-full h-[450px] sm:h-[580px] lg:h-[660px] object-cover object-top rounded-xl filter brightness-105 contrast-105 transition-transform duration-700 group-hover:scale-[1.02]"
                 />
@@ -48,7 +48,7 @@ export default function SportsAcademy({ config, onNavigate }: SportsAcademyProps
                     </span>
                   </div>
                   <h4 className="font-extrabold text-sm sm:text-base text-white">
-                    Basketball & Athletics Leadership at G.S Gacuba II A
+                    Basketball & Athletics Leadership at Graben Highlight Academy
                   </h4>
                   <p className="text-[11px] text-gray-300 font-light">
                     Balancing rigorous academic streams (MPC & HGL) with competitive sports excellence in Gisenyi sector.
@@ -69,7 +69,7 @@ export default function SportsAcademy({ config, onNavigate }: SportsAcademyProps
 
               {/* Title */}
               <h1 className="font-sans font-black text-3xl sm:text-5xl text-white tracking-tight leading-tight">
-                G.S Gacuba II A Athletic & Sports Academy
+                Graben Highlight Academy Athletic & Sports Academy
               </h1>
 
               {/* Accent Divider */}
@@ -77,7 +77,7 @@ export default function SportsAcademy({ config, onNavigate }: SportsAcademyProps
 
               {/* Description */}
               <p className="text-gray-200 text-sm sm:text-base leading-relaxed font-light">
-                At Groupe Scolaire Gacuba II A, athletics and academic rigor go hand-in-hand. Our sports academy provides elite coaching in basketball, football varsity, volleyball, and track athletics. Competing in Rubavu District and national FEASSSA school championships, our student athletes build endurance, leadership, sportsmanship, and academic resilience.
+                At Graben Highlight Academy, athletics and academic rigor go hand-in-hand. Our sports academy provides coaching in basketball, football varsity, volleyball, and track athletics. Competing in district and national school championships, our student athletes build endurance, leadership, sportsmanship, and academic resilience.
               </p>
 
               {/* Key Features list */}
@@ -137,7 +137,7 @@ export default function SportsAcademy({ config, onNavigate }: SportsAcademyProps
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-extrabold tracking-widest uppercase text-[#ea580c]">
-              ATHLETIC DISCIPLINES AT G.S GACUBA II A
+              ATHLETIC DISCIPLINES AT GRABEN HIGHLIGHT ACADEMY
             </span>
             <h3 className="font-sans font-extrabold text-2xl sm:text-3xl text-gray-900 tracking-tight">
               Multidisciplinary Athletics in Gisenyi
