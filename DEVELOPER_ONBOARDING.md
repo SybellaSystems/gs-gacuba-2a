@@ -10,6 +10,16 @@
 
 This guide helps a developer get the existing project running and make changes safely. The product requirements and design documents describe the proposed nursery/primary direction; not all of those requirements have been implemented in the current code.
 
+## Project roles
+
+| Role | Assigned person |
+|---|---|
+| Project Lead | BESSORA Neema Hirwa |
+| Academy Approver | Rwema Sadiki, Headmaster |
+| Developer / Software Engineer (SE) | Prashant Gangwar |
+
+Coordinate requirements, scope, and delivery with the Project Lead. Get academy content and launch approval from the Academy Approver or a delegate whose authority is confirmed in writing.
+
 ## 1. Before you start
 
 - Use Node.js 20 or newer and npm.

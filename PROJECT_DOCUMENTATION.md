@@ -9,7 +9,9 @@
 | Charter status | Draft for stakeholder review |
 | Version | 1.0 |
 | Prepared | 5 December 2026 |
-| Project sponsor / approver | To be confirmed by the academy |
+| Project Lead | BESSORA Neema Hirwa |
+| Academy Approver / Headmaster | Rwema Sadiki |
+| Developer / Software Engineer (SE) | Prashant Gangwar |
 | Target delivery date | Confirm against the signed service agreement |
 
 This charter defines the intended outcomes, boundaries, delivery approach, and success measures for the website project. It summarizes the supplied website service agreement and the current application state. It is not a replacement for the signed agreement.
@@ -143,13 +145,13 @@ Key locations:
 
 | Stakeholder | Responsibilities |
 |---|---|
-| Academy sponsor / approver — to be named | Approve project priorities, public content, design, and final acceptance |
-| Academy content owners — to be named | Supply accurate text, images, school details, and timely review feedback |
+| Academy Approver — Rwema Sadiki (Headmaster) | Approve public content, design, and final academy acceptance |
+| Project Lead — BESSORA Neema Hirwa | Coordinate scope, schedule, stakeholder reviews, collection of accurate text/images/school details and permissions, hosting, and acceptance recommendation |
 | Sybella Systems | Plan, design, develop, deploy, and provide the agreed hosting, maintenance, updates, and technical support |
-| Development team | Maintain code quality, test changes, document technical decisions, and raise risks or scope changes |
+| Developer — Prashant Gangwar (Software Engineer, SE) | Maintain code quality, test changes, document technical decisions, and raise risks or scope changes |
 | Website visitors | Use public information and contact the academy through the channels provided |
 
-The academy should appoint one primary content approver to consolidate feedback and avoid conflicting instructions.
+Rwema Sadiki (Headmaster) is the named Academy Approver. The Project Lead should consolidate feedback and coordinate any additional content owners to avoid conflicting instructions.
 
 ## 7. Schedule and milestones
 
@@ -157,7 +159,7 @@ The signed service agreement specifies a service period and contains handwritten
 
 | Milestone | Target / status |
 |---|---|
-| Confirm charter, sponsor, and academy approver | To be confirmed |
+| Confirm named roles and authorized sign-off route | Roles assigned; verify authority at kickoff |
 | Confirm school facts, content, brand assets, and contact channels | To be confirmed |
 | Review and approve website design/content | To be scheduled |
 | Complete implementation and internal testing | To be scheduled |
@@ -257,7 +259,7 @@ Any change to scope, schedule, or deliverables should be recorded with its impac
 
 ## 13. Handoff checklist
 
-- [ ] Name the project sponsor and primary academy approver.
+- [ ] Confirm the authorized sign-off route for BESSORA Neema Hirwa (Project Lead) and Rwema Sadiki (Academy Approver).
 - [ ] Confirm dates against the signed agreement.
 - [ ] Approve the academy logo, colors, contact details, social accounts, and location.
 - [ ] Verify programs, admissions information, accreditation, outcomes, and announcements.
@@ -273,5 +275,6 @@ This draft is ready for review. Completing the approval details below confirms a
 
 | Role | Name | Approval / date |
 |---|---|---|
-| Academy sponsor / approver | To be completed | To be completed |
+| Project Lead | BESSORA Neema Hirwa | To be completed |
+| Academy Approver / Headmaster | Rwema Sadiki | To be completed |
 | Sybella Systems representative | To be completed | To be completed |

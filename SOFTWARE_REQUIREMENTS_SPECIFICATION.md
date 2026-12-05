@@ -9,6 +9,9 @@
 | Status | Draft for requirements review |
 | Version | 0.1 |
 | Prepared | 5 December 2026 |
+| Project Lead | BESSORA Neema Hirwa |
+| Academy Approver | Rwema Sadiki, Headmaster |
+| Developer | Prashant Gangwar, Software Engineer (SE) |
 | Intended readers | Academy representatives, project manager, designers, developers, testers, and operations/support |
 | Related documents | [Project Charter](./PROJECT_DOCUMENTATION.md), [Statement of Work](./STATEMENT_OF_WORK.md) |
 
@@ -102,7 +105,7 @@ The website is not a child-facing account system. Children must not be asked to 
 ### 2.6 Assumptions and dependencies
 
 - The academy will confirm the exact ages, class names, curriculum, language(s), admissions process, school calendar, and operating arrangements.
-- The academy will nominate an authorized sponsor and a primary content approver.
+- BESSORA Neema Hirwa is the Project Lead, and Rwema Sadiki (Headmaster) is the Academy Approver; any additional sponsor or delegated approval authority must be confirmed under applicable governance.
 - The academy will supply approved branding, images, contact information, policies, and copy.
 - The domain and hosting owner will provide required access before deployment.
 - The service provider and customer will confirm dates, delivery milestones, and review windows against the signed agreement.

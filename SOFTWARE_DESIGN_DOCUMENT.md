@@ -9,6 +9,9 @@
 | Status | Draft design for review |
 | Version | 0.1 |
 | Prepared | 5 December 2026 |
+| Project Lead | BESSORA Neema Hirwa |
+| Academy Approver | Rwema Sadiki, Headmaster |
+| Developer / Software Engineer (SE) | Prashant Gangwar |
 | Related documents | [Project Charter](./PROJECT_DOCUMENTATION.md), [Statement of Work](./STATEMENT_OF_WORK.md), [Software Requirements Specification](./SOFTWARE_REQUIREMENTS_SPECIFICATION.md) |
 
 This design describes the current implementation and a proposed target architecture for the nursery and primary-school website. Proposed design is not implemented unless explicitly noted. Requirements and acceptance criteria are defined in the SRS.
@@ -161,7 +164,7 @@ This is a conceptual model, not a committed schema. Field names and optionality 
 For the first release:
 
 1. The academy provides content and evidence/approval for public facts.
-2. A named academy approver signs off the material.
+2. Academy Approver Rwema Sadiki (Headmaster), or an authorized delegate confirmed in writing, signs off the material.
 3. A developer edits the typed static content and approved asset references.
 4. The development team runs TypeScript validation, builds the site, and reviews the preview.
 5. The authorized release owner deploys the approved build.
@@ -298,7 +301,7 @@ flowchart LR
 
 ## 11. Migration sequence
 
-1. **Confirm design inputs:** academy identity, learning stages, languages, contact details, safeguarding summaries, admissions process, media permissions, hosting, and authorized approvers.
+1. **Confirm design inputs:** academy identity, learning stages, languages, contact details, safeguarding summaries, admissions process, media permissions, hosting, and any authorized approval delegates.
 2. **Clean content/data types:** remove secondary-specific claims and replace the `SchoolConfig` shape with a model suited to confirmed nursery/primary content.
 3. **Simplify page map:** prioritize Home, About, Early Years, Primary, Admissions, School Life/Care, News, Gallery, and Contact; omit empty or unapproved sections.
 4. **Adapt shared navigation and shell:** labels, page titles, mobile navigation, footer, and contact actions.

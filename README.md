@@ -2,7 +2,7 @@
 
 A frontend-only school website built with React, TypeScript, and Vite. All displayed school content is bundled in `src/data/schools.ts`; the site does not require a database, backend server, or environment variables.
 
-See [DEVELOPER_ONBOARDING.md](./DEVELOPER_ONBOARDING.md) to set up and work on the project. The [Project Charter](./PROJECT_DOCUMENTATION.md), [Statement of Work](./STATEMENT_OF_WORK.md), [SRS](./SOFTWARE_REQUIREMENTS_SPECIFICATION.md), [Software Design](./SOFTWARE_DESIGN_DOCUMENT.md), and [UI/UX Design](./UI_UX_DESIGN_DOCUMENT.md) document project scope, requirements, architecture, and user experience.
+See [DEVELOPER_ONBOARDING.md](./DEVELOPER_ONBOARDING.md) to set up and work on the project, and [DELIVERY_BACKLOG_2026-12-07_to_2026-12-13.md](./DELIVERY_BACKLOG_2026-12-07_to_2026-12-13.md) for the dated one-week delivery plan. The [Project Charter](./PROJECT_DOCUMENTATION.md), [Statement of Work](./STATEMENT_OF_WORK.md), [SRS](./SOFTWARE_REQUIREMENTS_SPECIFICATION.md), [Software Design](./SOFTWARE_DESIGN_DOCUMENT.md), and [UI/UX Design](./UI_UX_DESIGN_DOCUMENT.md) document project scope, requirements, architecture, and user experience.
 
 ## Run locally
 

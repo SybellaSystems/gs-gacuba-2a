@@ -16,15 +16,19 @@ This Statement of Work (SOW) describes the parties, background, and intended out
 
 ### Customer
 
-**Graben Highlight Academy** is the customer and owner of the academy information and materials it supplies for publication. The academy will nominate an authorized project representative and a primary content approver.
+**Graben Highlight Academy** is the customer and owner of the academy information and materials it supplies for publication. The assigned Project Lead is BESSORA Neema Hirwa, and the assigned Academy Approver is Rwema Sadiki, Headmaster. The parties should confirm the authorized signatory and approval authority under the signed agreement and applicable governance documents.
 
-**Authorized representative:** To be confirmed by the academy.
+**Project Lead:** BESSORA Neema Hirwa.
+
+**Academy Approver:** Rwema Sadiki, Headmaster.
 
 ### Service provider
 
 **Sybella Systems** is the service provider responsible for the website services agreed between the parties.
 
 **Authorized representative:** Confirm with Sybella Systems.
+
+**Assigned developer:** Prashant Gangwar, Software Engineer (SE). Sybella Systems remains the service-provider party under the agreement.
 
 ### Intended users
 
@@ -81,7 +85,7 @@ The signed service agreement controls the precise service period, payment terms,
 
 ### Customer responsibilities
 
-The academy will:
+The academy, coordinated by Project Lead BESSORA Neema Hirwa and with academy approval from Headmaster Rwema Sadiki, will:
 
 - Provide accurate and approved school information, content, and image assets.
 - Identify authorized decision-makers and consolidate feedback through a primary approver.
@@ -112,5 +116,5 @@ Approval of this SOW should be completed by authorized representatives of both p
 
 | Party | Authorized representative | Signature / date |
 |---|---|---|
-| Graben Highlight Academy | To be confirmed | To be completed |
+| Graben Highlight Academy | Rwema Sadiki, Headmaster (subject to signatory authority confirmation) | To be completed |
 | Sybella Systems | To be confirmed | To be completed |

@@ -8,6 +8,9 @@
 | Status | Draft design guidance |
 | Version | 0.1 |
 | Prepared | 5 December 2026 |
+| Project Lead | BESSORA Neema Hirwa |
+| Academy Approver | Rwema Sadiki, Headmaster |
+| Developer / Software Engineer (SE) | Prashant Gangwar |
 | Related documents | [Project Charter](./PROJECT_DOCUMENTATION.md), [Statement of Work](./STATEMENT_OF_WORK.md), [Software Requirements Specification](./SOFTWARE_REQUIREMENTS_SPECIFICATION.md), [Software Design Description](./SOFTWARE_DESIGN_DOCUMENT.md) |
 
 This document defines the proposed experience and interface guidance for the nursery and primary-school website. It describes intended design behavior; it does not claim that the current site already meets these guidelines. Academy branding, school information, and content must be approved before release.
@@ -330,7 +333,7 @@ Record whether each participant completes the task, where they hesitate, and wha
 - Whether to retain any carousel or remove it in favor of a static hero.
 - Which fonts and image formats are acceptable for brand and performance.
 - The academy's child-image consent, review, and removal process.
-- Who has authority to approve UI, content, and final acceptance under the project governance documents.
+- Whether any delegated or alternate approver is required for UI, content, or final acceptance under the project governance documents.
 
 ## 14. Revision history
 
